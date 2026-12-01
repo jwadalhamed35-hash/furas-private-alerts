@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "next_number": 91,
+  "next_number": 93,
   "projects": {
     "Investment:01-23-004315-7": {
       "number": 1,
@@ -137,13 +137,15 @@
     "Investment:01-25-015301-3009": {
       "number": 13,
       "object_id": 1112950,
-      "fingerprint": "ac61b0b635a0f85bfea028b5680d8348a14deebe08c35e0b828a2f53dc89c342:active",
+      "fingerprint": "ac61b0b635a0f85bfea028b5680d8348a14deebe08c35e0b828a2f53dc89c342:closed",
       "pending": null,
       "message_ids": [
         118,
-        119
+        119,
+        355,
+        356
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-25-015703-5003": {
       "number": 14,
@@ -999,6 +1001,28 @@
       "message_ids": [
         349,
         350
+      ],
+      "was_active": true
+    },
+    "Investment:01-23-005301-2013": {
+      "number": 91,
+      "object_id": 567478,
+      "fingerprint": "c5572aa8962cdb3c81617169e4784400ab81e5c2b1c8adadb08625ee501d2bc9:active",
+      "pending": null,
+      "message_ids": [
+        351,
+        352
+      ],
+      "was_active": true
+    },
+    "Investment:01-24-005301-1012": {
+      "number": 92,
+      "object_id": 861807,
+      "fingerprint": "2bd4e39af723b1bf7ec84dfd8778d1e16bc5c076ac7f63f0198821005d33962e:active",
+      "pending": null,
+      "message_ids": [
+        353,
+        354
       ],
       "was_active": true
     }
