@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "next_number": 93,
+  "next_number": 94,
   "projects": {
     "Investment:01-23-004315-7": {
       "number": 1,
@@ -27,11 +27,13 @@
     "Investment:01-23-012604-13001": {
       "number": 3,
       "object_id": 650697,
-      "fingerprint": "f1075ba8fb1a785a89016d3c14e5b337e30bbe26c13f48823c20f975e7eddd3d:active",
+      "fingerprint": "65a8b8d2224214179e5199cb476a0807886ba644ed9ca1255b1494eb511dc572:active",
       "pending": null,
       "message_ids": [
         98,
-        99
+        99,
+        359,
+        360
       ],
       "was_active": true
     },
@@ -719,11 +721,13 @@
     "Investment:01-26-010001-18003": {
       "number": 65,
       "object_id": 1751466,
-      "fingerprint": "8726ced204746b77ddd9609dc0a940434f9e59d5139e65c9d7b5fe107c3b1e5f:active",
+      "fingerprint": "c69726e5aba0000ffa2b1ed067ab016642bcafe9c444fa1022fb144638155dfc:active",
       "pending": null,
       "message_ids": [
         222,
-        223
+        223,
+        361,
+        362
       ],
       "was_active": true
     },
@@ -897,15 +901,17 @@
     "Investment:06-26-18115-26006": {
       "number": 81,
       "object_id": 1798165,
-      "fingerprint": "cd46c040ae732c1146e70937ad13aa870e1b5c3b32edae68af886c5a61c2b9b3:closed",
+      "fingerprint": "0a4ae2b4371b2c309447f4a6f0d2e83655f90083222abbf04cff18482dbd628b:active",
       "pending": null,
       "message_ids": [
         254,
         255,
         335,
-        336
+        336,
+        363,
+        364
       ],
-      "was_active": false
+      "was_active": true
     },
     "Investment:06-26-188680-5009": {
       "number": 82,
@@ -1025,6 +1031,17 @@
       "message_ids": [
         353,
         354
+      ],
+      "was_active": true
+    },
+    "Investment:26-12-2554802": {
+      "number": 93,
+      "object_id": 1832126,
+      "fingerprint": "0d857f4749025e2b4e2b0823a7373abc793b963d9ee82a3801740fc984e137ba:active",
+      "pending": null,
+      "message_ids": [
+        365,
+        366
       ],
       "was_active": true
     }
