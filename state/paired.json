@@ -51,13 +51,15 @@
     "Investment:01-24-012604-4001": {
       "number": 5,
       "object_id": 928654,
-      "fingerprint": "612c0eee0243d062c4bb9fc053c3d2db32da90f9e5f19ae96d1ea450f29a7772:active",
+      "fingerprint": "612c0eee0243d062c4bb9fc053c3d2db32da90f9e5f19ae96d1ea450f29a7772:closed",
       "pending": null,
       "message_ids": [
         102,
-        103
+        103,
+        371,
+        372
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-25-005705-1001": {
       "number": 6,
