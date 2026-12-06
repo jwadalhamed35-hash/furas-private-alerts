@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "next_number": 96,
+  "next_number": 98,
   "projects": {
     "Investment:01-23-004315-7": {
       "number": 1,
@@ -420,46 +420,54 @@
     "Investment:01-26-004701-7003": {
       "number": 38,
       "object_id": 1769627,
-      "fingerprint": "cc320c0d293b00d9586ea37c1fb6de20e4897f61274798658a59f40dcb73417c:active",
+      "fingerprint": "cc320c0d293b00d9586ea37c1fb6de20e4897f61274798658a59f40dcb73417c:closed",
       "pending": null,
       "message_ids": [
         168,
-        169
+        169,
+        373,
+        374
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-004701-7004": {
       "number": 39,
       "object_id": 1769630,
-      "fingerprint": "7795f4c7c9cdb709492073b297a285d08cc43cafc6d888c56ada1093be6be912:active",
+      "fingerprint": "7795f4c7c9cdb709492073b297a285d08cc43cafc6d888c56ada1093be6be912:closed",
       "pending": null,
       "message_ids": [
         170,
-        171
+        171,
+        375,
+        376
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-004701-7005": {
       "number": 40,
       "object_id": 1769634,
-      "fingerprint": "9b3d76878e6f561f8632b0db7377c4625c118f9e68006ff94f472656bf61a9d2:active",
+      "fingerprint": "9b3d76878e6f561f8632b0db7377c4625c118f9e68006ff94f472656bf61a9d2:closed",
       "pending": null,
       "message_ids": [
         172,
-        173
+        173,
+        377,
+        378
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-004701-7006": {
       "number": 41,
       "object_id": 1769639,
-      "fingerprint": "c67a7c8b62758ba244da83cd9b550729695242834b1ca196148e4b46152c4574:active",
+      "fingerprint": "c67a7c8b62758ba244da83cd9b550729695242834b1ca196148e4b46152c4574:closed",
       "pending": null,
       "message_ids": [
         174,
-        175
+        175,
+        379,
+        380
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-004706-8001": {
       "number": 42,
@@ -712,11 +720,13 @@
     "Investment:01-26-010001-16005": {
       "number": 64,
       "object_id": 1736669,
-      "fingerprint": "2b78bc9dc635bef153845a3ccde58f77b76573024c4cc20aecc9a5f425f0dd31:active",
+      "fingerprint": "d6c2e46347885131e4700aa02f177aeb4ed1ce3b973c020abb3ac213a11d3362:active",
       "pending": null,
       "message_ids": [
         220,
-        221
+        221,
+        381,
+        382
       ],
       "was_active": true
     },
@@ -1066,6 +1076,28 @@
       "message_ids": [
         369,
         370
+      ],
+      "was_active": true
+    },
+    "Investment:01-26-018704-4001": {
+      "number": 96,
+      "object_id": 1644806,
+      "fingerprint": "5523d03b308416db0fc7b080c340ba1497874245f1c4a5d669a0fcabeffc4142:active",
+      "pending": null,
+      "message_ids": [
+        383,
+        384
+      ],
+      "was_active": true
+    },
+    "TemporaryRental:02-26-007707-39006": {
+      "number": 97,
+      "object_id": 1823996,
+      "fingerprint": "db3ebc3704dc8d94827bbac58334e41a0caafec6b6f94cba7a857aaa205e8637:active",
+      "pending": null,
+      "message_ids": [
+        385,
+        386
       ],
       "was_active": true
     }
