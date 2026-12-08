@@ -268,31 +268,28 @@
     "Investment:01-26-004202-2019": {
       "number": 24,
       "object_id": 1783765,
-      "fingerprint": "7bb9824b3915e925ff6eefd0e6fe01157c6f6844e5ad5a20fedd64b2eafdb6fc:active",
-      "pending": {
-        "revision": "7bb9824b3915e925ff6eefd0e6fe01157c6f6844e5ad5a20fedd64b2eafdb6fc:closed",
-        "messages": [
-          "تحديث حالة الفرصة — غير متاحة حالياً | محطات الوقود (مشروع رقم 24)\nتحديث بيانات المشروع\nرقم الفرصة: 01-26-004202-2019\nترميم و تشغيل و صيانة استثمار نشاط تجاري محطة وقود فئة ب بقرية مشرفة الضليعي بالمخطط 795 - الأنشطة التجارية - أنشطة التجارة العامة - عام\nالموقع: منطقة الرياض — عفيف — بلدية محافظة عفيف\nآخر موعد لبيع الكراسة: 2026-12-07 07:00 (السعودية)\nالتفاصيل: https://furas.momah.gov.sa/opportunity/01-26-004202-2019?type=Investment\nخرائط Google: https://www.google.com/maps/search/?api=1&query=23.8396177%2C42.8808313\nمصدر النقطة: خريطة فرص الرسمية؛ يرجى مطابقتها مع كراسة المشروع.\nحالة المنصة: Announced / Announced",
-          "تحديث حالة الفرصة — غير متاحة حالياً | محطات الوقود (مشروع رقم 24)\nتحديث بيانات المشروع\nترميم و تشغيل و صيانة استثمار نشاط تجاري محطة وقود فئة ب بقرية مشرفة الضليعي بالمخطط 795 - الأنشطة التجارية - أنشطة التجارة العامة - عام\nالموقع: منطقة الرياض — عفيف — بلدية محافظة عفيف\nآخر موعد لبيع الكراسة: 2026-12-07 07:00 (السعودية)\nخرائط Google: https://www.google.com/maps/search/?api=1&query=23.8396177%2C42.8808313\nحالة المنصة: Announced / Announced"
-        ],
-        "accepted": 0
-      },
+      "fingerprint": "7bb9824b3915e925ff6eefd0e6fe01157c6f6844e5ad5a20fedd64b2eafdb6fc:closed",
+      "pending": null,
       "message_ids": [
         140,
-        141
+        141,
+        395,
+        396
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-004202-2020": {
       "number": 25,
       "object_id": 1783775,
-      "fingerprint": "0ccbb98493b6ad3415cb8141471c500957812addcfb91ff659e99aad0f8c509d:active",
+      "fingerprint": "0ccbb98493b6ad3415cb8141471c500957812addcfb91ff659e99aad0f8c509d:closed",
       "pending": null,
       "message_ids": [
         142,
-        143
+        143,
+        397,
+        398
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-004203-5006": {
       "number": 26,
@@ -724,11 +721,13 @@
     "Investment:01-26-010001-16001": {
       "number": 63,
       "object_id": 1736503,
-      "fingerprint": "33db266792db70effa605a18c8246e4473b036694a09a97fc0dc63233a795aa4:active",
+      "fingerprint": "8bca00c88d2b7b1af84ce5a841ece3402aa0e74d22d0315646675614f3697709:active",
       "pending": null,
       "message_ids": [
         218,
-        219
+        219,
+        399,
+        400
       ],
       "was_active": true
     },
