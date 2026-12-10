@@ -296,24 +296,28 @@
     "Investment:01-26-004203-5006": {
       "number": 26,
       "object_id": 1784997,
-      "fingerprint": "a44f0cf40c96e4c518958e2578c1c40cb6202406e71b4ce17339d3b231d66564:active",
+      "fingerprint": "a44f0cf40c96e4c518958e2578c1c40cb6202406e71b4ce17339d3b231d66564:closed",
       "pending": null,
       "message_ids": [
         144,
-        145
+        145,
+        405,
+        406
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-004203-5013": {
       "number": 27,
       "object_id": 1785043,
-      "fingerprint": "92bcd67cb104cc3bacd6a18fff8975357df30973d0913c395bc0706ac470b22a:active",
+      "fingerprint": "92bcd67cb104cc3bacd6a18fff8975357df30973d0913c395bc0706ac470b22a:closed",
       "pending": null,
       "message_ids": [
         146,
-        147
+        147,
+        407,
+        408
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-004302-37001": {
       "number": 28,
@@ -668,13 +672,15 @@
     "Investment:01-26-009704-18003": {
       "number": 58,
       "object_id": 1748167,
-      "fingerprint": "a41820b7c25ede8055e258f02a7525fcc5727def95ba836a284fdfb0722b96b2:active",
+      "fingerprint": "a41820b7c25ede8055e258f02a7525fcc5727def95ba836a284fdfb0722b96b2:closed",
       "pending": null,
       "message_ids": [
         208,
-        209
+        209,
+        409,
+        410
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-009705-5004": {
       "number": 59,
@@ -701,13 +707,15 @@
     "Investment:01-26-009707-17001": {
       "number": 61,
       "object_id": 1717754,
-      "fingerprint": "45ed15bfb0f9920f924b842f92daffedeba6629ea567b95ad9b20ac2674e677c:active",
+      "fingerprint": "45ed15bfb0f9920f924b842f92daffedeba6629ea567b95ad9b20ac2674e677c:closed",
       "pending": null,
       "message_ids": [
         214,
-        215
+        215,
+        411,
+        412
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-009715-7001": {
       "number": 62,
