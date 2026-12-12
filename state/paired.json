@@ -5,13 +5,15 @@
     "Investment:01-23-004315-7": {
       "number": 1,
       "object_id": 527633,
-      "fingerprint": "b92f8ee9c7307574a114b331b947cf7710063680e1b53c97e42f9393977f32be:active",
+      "fingerprint": "b92f8ee9c7307574a114b331b947cf7710063680e1b53c97e42f9393977f32be:closed",
       "pending": null,
       "message_ids": [
         94,
-        95
+        95,
+        413,
+        414
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-23-007403-1007": {
       "number": 2,
