@@ -112,13 +112,15 @@
     "Investment:01-25-009708-6002": {
       "number": 10,
       "object_id": 1109790,
-      "fingerprint": "79ae7f0ae243ca3f54189a93f9be9f4dbf73af8c5f6b4261091f4dcd092dc5bc:active",
+      "fingerprint": "79ae7f0ae243ca3f54189a93f9be9f4dbf73af8c5f6b4261091f4dcd092dc5bc:closed",
       "pending": null,
       "message_ids": [
         112,
-        113
+        113,
+        415,
+        416
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-25-013701-2": {
       "number": 11,
@@ -641,11 +643,13 @@
     "Investment:01-26-008303-18001": {
       "number": 55,
       "object_id": 1790890,
-      "fingerprint": "37d84415df3c579641c15eb0eb7d5aeafb06c097ce1150f83370cc56b7f45b5e:active",
+      "fingerprint": "bee80031bfb462750958083beab7d850d3f28eedbdbae0da79a2a329a8888f1a:active",
       "pending": null,
       "message_ids": [
         202,
-        203
+        203,
+        417,
+        418
       ],
       "was_active": true
     },
@@ -851,13 +855,15 @@
     "Investment:01-26-015301-11002": {
       "number": 73,
       "object_id": 1787452,
-      "fingerprint": "a839027ba6f72c8812c3d4e9a7baf602aa58ff6be6c1167db65808057d724b35:active",
+      "fingerprint": "a839027ba6f72c8812c3d4e9a7baf602aa58ff6be6c1167db65808057d724b35:closed",
       "pending": null,
       "message_ids": [
         238,
-        239
+        239,
+        419,
+        420
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-015702-3001": {
       "number": 74,
@@ -884,24 +890,28 @@
     "Investment:01-26-015707-8002": {
       "number": 76,
       "object_id": 1789449,
-      "fingerprint": "437985e6c4c0a87e9f9ad44ac0390f68baa9d3fe12c9a4e912b0939ad67e8437:active",
+      "fingerprint": "437985e6c4c0a87e9f9ad44ac0390f68baa9d3fe12c9a4e912b0939ad67e8437:closed",
       "pending": null,
       "message_ids": [
         244,
-        245
+        245,
+        421,
+        422
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-015707-8003": {
       "number": 77,
       "object_id": 1789437,
-      "fingerprint": "3caded3ee87e8c7cc45e2d6308dd5d9259ac5e835788b27c2396eeaf0cb78087:active",
+      "fingerprint": "3caded3ee87e8c7cc45e2d6308dd5d9259ac5e835788b27c2396eeaf0cb78087:closed",
       "pending": null,
       "message_ids": [
         246,
-        247
+        247,
+        423,
+        424
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-016001-35001": {
       "number": 78,
