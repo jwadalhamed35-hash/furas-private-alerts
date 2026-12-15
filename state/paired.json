@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "next_number": 99,
+  "next_number": 100,
   "projects": {
     "Investment:01-23-004315-7": {
       "number": 1,
@@ -68,13 +68,15 @@
     "Investment:01-25-005705-1001": {
       "number": 6,
       "object_id": 1097988,
-      "fingerprint": "c8a4ae3d5a4a549b3e928ed16971af2de05bf428643ed6c083ebce30e911b181:active",
+      "fingerprint": "c8a4ae3d5a4a549b3e928ed16971af2de05bf428643ed6c083ebce30e911b181:closed",
       "pending": null,
       "message_ids": [
         104,
-        105
+        105,
+        425,
+        426
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-25-007001-46002": {
       "number": 7,
@@ -239,13 +241,15 @@
     "Investment:01-26-003601-6001": {
       "number": 21,
       "object_id": 1791671,
-      "fingerprint": "0dfd02a446da9a9552af4818036c06c9ed2402467f78070d1e2203848664f54a:active",
+      "fingerprint": "0dfd02a446da9a9552af4818036c06c9ed2402467f78070d1e2203848664f54a:closed",
       "pending": null,
       "message_ids": [
         134,
-        135
+        135,
+        427,
+        428
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-003703-9001": {
       "number": 22,
@@ -811,13 +815,15 @@
     "Investment:01-26-013001-33001": {
       "number": 69,
       "object_id": 1790274,
-      "fingerprint": "b7bfc3ab31e3c2b7645c6fc07edfc367efa7c7caa2cecbe1eb20792c71bc2492:active",
+      "fingerprint": "b7bfc3ab31e3c2b7645c6fc07edfc367efa7c7caa2cecbe1eb20792c71bc2492:closed",
       "pending": null,
       "message_ids": [
         230,
-        231
+        231,
+        429,
+        430
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-013701-6001": {
       "number": 70,
@@ -1145,6 +1151,17 @@
       "message_ids": [
         403,
         404
+      ],
+      "was_active": true
+    },
+    "Investment:01-26-013001-38014": {
+      "number": 99,
+      "object_id": 1838087,
+      "fingerprint": "cda3cc46be9469dea89a4422fdabe5a567ed3ac4c9107b357126c8c6682d0c5d:active",
+      "pending": null,
+      "message_ids": [
+        431,
+        432
       ],
       "was_active": true
     }
