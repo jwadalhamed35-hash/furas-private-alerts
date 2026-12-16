@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "next_number": 100,
+  "next_number": 102,
   "projects": {
     "Investment:01-23-004315-7": {
       "number": 1,
@@ -1176,6 +1176,28 @@
       "message_ids": [
         431,
         432
+      ],
+      "was_active": true
+    },
+    "Investment:01-26-004307-6001": {
+      "number": 100,
+      "object_id": 1836521,
+      "fingerprint": "d79822c88ebdd79886b6fa744c13acc25195225626c272adef72d69a8a053589:active",
+      "pending": null,
+      "message_ids": [
+        447,
+        448
+      ],
+      "was_active": true
+    },
+    "Investment:01-26-004307-7002": {
+      "number": 101,
+      "object_id": 1838733,
+      "fingerprint": "1a38a52e170ee100625d081b9d6f051233caa7bd0031e2d9153a880d5e9d1979:active",
+      "pending": null,
+      "message_ids": [
+        449,
+        450
       ],
       "was_active": true
     }
