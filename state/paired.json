@@ -502,13 +502,15 @@
     "Investment:01-26-004706-8001": {
       "number": 42,
       "object_id": 1788193,
-      "fingerprint": "fbae5401f64b3a5e7465f24a1e91cb92d712c878769e785021cf642a9e34b685:active",
+      "fingerprint": "fbae5401f64b3a5e7465f24a1e91cb92d712c878769e785021cf642a9e34b685:closed",
       "pending": null,
       "message_ids": [
         176,
-        177
+        177,
+        455,
+        456
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-005001-27017": {
       "number": 43,
