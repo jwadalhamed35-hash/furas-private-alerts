@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "next_number": 107,
+  "next_number": 108,
   "projects": {
     "Investment:01-23-004315-7": {
       "number": 1,
@@ -1257,6 +1257,17 @@
       "message_ids": [
         463,
         464
+      ],
+      "was_active": true
+    },
+    "Investment:01-26-007702-5002": {
+      "number": 107,
+      "object_id": 1843206,
+      "fingerprint": "5e30d423344ce61d3f058d2a91c8ecf3483c97665c52938a8947ff191bf65506:active",
+      "pending": null,
+      "message_ids": [
+        465,
+        466
       ],
       "was_active": true
     }
