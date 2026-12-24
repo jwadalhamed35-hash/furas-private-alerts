@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "next_number": 110,
+  "next_number": 113,
   "projects": {
     "Investment:01-23-004315-7": {
       "number": 1,
@@ -1298,6 +1298,39 @@
       "message_ids": [
         477,
         478
+      ],
+      "was_active": true
+    },
+    "Investment:01-24-005701-5003": {
+      "number": 110,
+      "object_id": 941157,
+      "fingerprint": "7403546224257b8b7f2217244bd8088006597a176056b026a08158850de36d57:active",
+      "pending": null,
+      "message_ids": [
+        479,
+        480
+      ],
+      "was_active": true
+    },
+    "Investment:01-25-005201-20010": {
+      "number": 111,
+      "object_id": 1425802,
+      "fingerprint": "40b9267b51aa8c503908697a8bc09beb43053c6b24eb7ac509874b69063da706:active",
+      "pending": null,
+      "message_ids": [
+        481,
+        482
+      ],
+      "was_active": true
+    },
+    "Investment:01-26-005201-1004": {
+      "number": 112,
+      "object_id": 453073,
+      "fingerprint": "c809138d7b3a610890a1c3f787df6ab39a4fdb2c056e82611c93ff21204fb876:active",
+      "pending": null,
+      "message_ids": [
+        483,
+        484
       ],
       "was_active": true
     }
