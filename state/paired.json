@@ -813,13 +813,15 @@
     "Investment:01-26-012302-11002": {
       "number": 67,
       "object_id": 1800022,
-      "fingerprint": "7ef89c910cfd35eaec1fa503062b7f00b2cad75ddb49723c9b1eef827d01bc4c:active",
+      "fingerprint": "7ef89c910cfd35eaec1fa503062b7f00b2cad75ddb49723c9b1eef827d01bc4c:closed",
       "pending": null,
       "message_ids": [
         226,
-        227
+        227,
+        489,
+        490
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-012605-7011": {
       "number": 68,
