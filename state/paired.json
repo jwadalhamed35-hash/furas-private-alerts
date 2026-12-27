@@ -517,13 +517,15 @@
     "Investment:01-26-005001-27017": {
       "number": 43,
       "object_id": 1790928,
-      "fingerprint": "976591b93e43e5922e9e980abeac3c0fb96d24e19d0688633a910dde9e5c7f9e:active",
+      "fingerprint": "976591b93e43e5922e9e980abeac3c0fb96d24e19d0688633a910dde9e5c7f9e:closed",
       "pending": null,
       "message_ids": [
         178,
-        179
+        179,
+        491,
+        492
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-006201-5005": {
       "number": 44,
@@ -691,13 +693,15 @@
     "Investment:01-26-009202-12001": {
       "number": 57,
       "object_id": 1798813,
-      "fingerprint": "df4bd2fcc0f771b3464ca252673dcdab0d018762ff8f516f33097b54969e8ee0:active",
+      "fingerprint": "df4bd2fcc0f771b3464ca252673dcdab0d018762ff8f516f33097b54969e8ee0:closed",
       "pending": null,
       "message_ids": [
         206,
-        207
+        207,
+        493,
+        494
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-009704-18003": {
       "number": 58,
