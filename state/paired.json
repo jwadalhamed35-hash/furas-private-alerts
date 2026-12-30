@@ -904,24 +904,28 @@
     "Investment:01-26-015702-3001": {
       "number": 74,
       "object_id": 1798727,
-      "fingerprint": "3c80f15855d6b89cf182cb2c9568a76cf06fb3e9a58f311aa31b2182e9ab5414:active",
+      "fingerprint": "3c80f15855d6b89cf182cb2c9568a76cf06fb3e9a58f311aa31b2182e9ab5414:closed",
       "pending": null,
       "message_ids": [
         240,
-        241
+        241,
+        497,
+        498
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-015702-4001": {
       "number": 75,
       "object_id": 1798745,
-      "fingerprint": "05cea6386aa63ee597f7d47afffc75cfb7df8b75f119f15d49740d718f2834be:active",
+      "fingerprint": "05cea6386aa63ee597f7d47afffc75cfb7df8b75f119f15d49740d718f2834be:closed",
       "pending": null,
       "message_ids": [
         242,
-        243
+        243,
+        499,
+        500
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-26-015707-8002": {
       "number": 76,
