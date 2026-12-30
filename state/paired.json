@@ -1138,13 +1138,15 @@
     "Investment:06-26-185256-58001": {
       "number": 94,
       "object_id": 1832126,
-      "fingerprint": "4649277781a8df174a14120a18c47f0dd4f42c74c3d0920f734b8c0a34e6c4da:active",
+      "fingerprint": "4649277781a8df174a14120a18c47f0dd4f42c74c3d0920f734b8c0a34e6c4da:closed",
       "pending": null,
       "message_ids": [
         367,
-        368
+        368,
+        501,
+        502
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-22-015708-1006": {
       "number": 95,
