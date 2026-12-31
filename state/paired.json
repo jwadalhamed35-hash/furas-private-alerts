@@ -18,13 +18,15 @@
     "Investment:01-23-007403-1007": {
       "number": 2,
       "object_id": 1133757,
-      "fingerprint": "08111804e8f0ef65ebe5ab86e64cc9b9b11071ff1212ae40e2975c0b9411b64e:active",
+      "fingerprint": "08111804e8f0ef65ebe5ab86e64cc9b9b11071ff1212ae40e2975c0b9411b64e:closed",
       "pending": null,
       "message_ids": [
         96,
-        97
+        97,
+        503,
+        504
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-23-012604-13001": {
       "number": 3,
@@ -969,13 +971,15 @@
     "Investment:06-26-180262-5004": {
       "number": 79,
       "object_id": 1797536,
-      "fingerprint": "fd77f9b31fd0efbd775f385a77753e071c8f7986964ceac69b347d738c914213:active",
+      "fingerprint": "fd77f9b31fd0efbd775f385a77753e071c8f7986964ceac69b347d738c914213:closed",
       "pending": null,
       "message_ids": [
         250,
-        251
+        251,
+        505,
+        506
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:06-26-180578-63001": {
       "number": 80,
@@ -1094,13 +1098,15 @@
     "Investment:06-26-184622-9001": {
       "number": 90,
       "object_id": 1828929,
-      "fingerprint": "8a2f14a7c54458534492a55fc046f7ba9679067458472466bdf35d71cc3373c0:active",
+      "fingerprint": "8a2f14a7c54458534492a55fc046f7ba9679067458472466bdf35d71cc3373c0:closed",
       "pending": null,
       "message_ids": [
         349,
-        350
+        350,
+        509,
+        510
       ],
-      "was_active": true
+      "was_active": false
     },
     "Investment:01-23-005301-2013": {
       "number": 91,
@@ -1371,11 +1377,13 @@
     "Investment:06-26-180578-44001": {
       "number": 115,
       "object_id": 1743196,
-      "fingerprint": "3a7c32ec59f84fdce3b652c5f451f8c26b7b5aa64950c9b50a6d122a8eca9b1a:active",
+      "fingerprint": "ceb0be0bddc8d59d9769ab87b6fc3e970bebdab0dd382eb9129f58eff4def71f:active",
       "pending": null,
       "message_ids": [
         495,
-        496
+        496,
+        507,
+        508
       ],
       "was_active": true
     }
